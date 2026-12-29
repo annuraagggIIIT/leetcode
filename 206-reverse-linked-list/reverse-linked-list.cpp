@@ -13,8 +13,9 @@ public:
     ListNode* reverseList(ListNode* head) {
       ListNode* curr =head;
       ListNode* prev=nullptr;
-      ListNode* nexxt=nullptr;
       while(curr!=nullptr){
+              ListNode* nexxt=nullptr;
+
         nexxt=curr->next;
         curr->next=prev;
         prev=curr;
